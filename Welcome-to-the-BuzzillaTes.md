@@ -1,6 +1,7 @@
 Welcome to the BuzzillaTest wiki
-The BuzzillaTes is retrieving a list of site urls and return list of common words ordered by amount.
+The BuzzillaTes is retrieving a list of site URLs and return list of common words ordered by amount.
 
-To run the test there is a unitest in src\test\java\snir\test\BuzzillaTest\CommonWordsTest.java
+To run the test there is a unitest in
+ **src\test\java\snir\test\BuzzillaTest\CommonWordsTest.java**
 URL list can be changed and the amount parameter with change the size of the result list.
 
